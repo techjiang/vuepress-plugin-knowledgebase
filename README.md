@@ -11,14 +11,10 @@ VuePress 2 插件：在 `onGenerated` 钩子中遍历全站页面，把 Markdown
 ## 安装
 
 ```bash
-# 推荐：符合 VuePress 命名习惯的包名
 npm install -D vuepress-plugin-knowledgebase
-
-# 也可使用作用域包名（导出完全一致）
-npm install -D @cosc/plugin-knowledgebase
 ```
 
-> 说明：未作用域的 `plugin-knowledgebase` 被 npm 以「与已有包名过于相似」为由拒绝发布，`knowledgebase` 也已被其他维护者占用；因此实际可安装的是上面两个名称。
+> 说明：未作用域的 `plugin-knowledgebase` 被 npm 以「与已有包名过于相似」为由拒绝发布，`knowledgebase` 也已被其他维护者占用。请统一使用 `vuepress-plugin-knowledgebase`。
 
 ## 在 `.vuepress/config.ts` 中使用
 
