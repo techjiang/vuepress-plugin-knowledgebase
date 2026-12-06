@@ -1,6 +1,6 @@
 {
   "name": "plugin-knowledgebase",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "VuePress 2 build-time Markdown chunker for RAG knowledge bases, with structured JSON/JSONL output.",
   "type": "module",
   "main": "./dist/index.js",

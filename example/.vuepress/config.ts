@@ -1,5 +1,5 @@
 import { defineUserConfig } from 'vuepress'
-import knowledgeBase from 'plugin-knowledgebase'
+import knowledgeBase from 'vuepress-plugin-knowledgebase'
 
 export default defineUserConfig({
   lang: 'zh-CN',

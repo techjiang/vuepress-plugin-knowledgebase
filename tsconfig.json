@@ -12,7 +12,9 @@
     "types": ["node"],
     "baseUrl": ".",
     "paths": {
-      "plugin-knowledgebase": ["./src/index.ts"]
+      "plugin-knowledgebase": ["./src/index.ts"],
+      "vuepress-plugin-knowledgebase": ["./src/index.ts"],
+      "@cosc/plugin-knowledgebase": ["./src/index.ts"]
     },
     "forceConsistentCasingInFileNames": true
   },
