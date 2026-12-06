@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+.vuepress/.cache/
+.vuepress/dist/
+.npmrc.publish
+.test-tmp-*/

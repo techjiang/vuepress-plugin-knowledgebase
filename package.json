@@ -1,0 +1,69 @@
+{
+  "name": "plugin-knowledgebase",
+  "version": "0.2.0",
+  "description": "VuePress 2 build-time Markdown chunker for RAG knowledge bases, with structured JSON/JSONL output.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "vuepress",
+    "vuepress2",
+    "vuepress-plugin",
+    "vuepress-plugin-knowledgebase",
+    "rag",
+    "knowledge-base",
+    "markdown",
+    "chunking",
+    "jsonl",
+    "static-site"
+  ],
+  "homepage": "https://github.com/techjiang/vuepress-plugin-knowledgebase#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/techjiang/vuepress-plugin-knowledgebase.git"
+  },
+  "bugs": {
+    "url": "https://github.com/techjiang/vuepress-plugin-knowledgebase/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "科技酱",
+    "email": "official@tech.asoe.cn",
+    "url": "https://www.asoe.cn"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "vuepress": "^2.0.0-rc.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.0",
+    "vuepress": "^2.0.0-rc.33"
+  },
+  "allowScripts": {
+    "esbuild@0.27.7": true
+  }
+}
